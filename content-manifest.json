@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "approvedAt": "2026-12-01T13:20:06.151Z",
+  "approvedAt": "2026-12-01T13:20:43.854Z",
   "questions": {
     "호스트란?": "4fb0a4e8241324c00933655672146fcc9c5b8c80d702c9ef5baf3d3154551690",
     "도메인이란?": "40b3b73b56da657cd0f893ffb05f9ae224e4fe41e332860256700a7c2feeac60",
@@ -44,10 +44,10 @@
     "DNS란?": "738e250b4616b57fbbed2599efafb93918793efc5e232208dd98c6666b013cae",
     "Nginx란?": "8a1ddcc7e9a32f318631d23370948adbb2aee87d3cfbe90f685d8c394155bddf",
     "Proxy Server와 Reverse Proxy의 차이는?": "558e0534ffd2c7d84cf977c624b137c20c22528f39aa3d0720113e24944a26d5",
+    "TLS 인증서란?": "9974661388d68fa1409ce715eb5f742ca7ebdac538b9d41a7332be6ec1eec8f9",
     "로드 밸런서란?": "b05b5ff7cb28157656293bd01ea2eedd2c0d57894b94e421267d7b5dad42fbce",
     "쿠버네티스(K8s)란?": "515541737140b46251ed4bb55432ac0a216f58b5a7ecd84f166731266120ae72",
     "인그레스란?": "3af340e2a177775031ea09d17b9fd6cd194b2bc5aa9839b63ce221afee33ad36",
-    "TLS 인증서란?": "9974661388d68fa1409ce715eb5f742ca7ebdac538b9d41a7332be6ec1eec8f9",
     "HTTP와 HTTPS란?": "4485e0f98d4a016390f1c1e9a1e11bf4a70225bab04dd80b65e598d2047d20b2",
     "TLS handshake란?": "783366cc4ef99cab51b0238a3264986e2171060f8743b461b549772cecb977d4",
     "SSL과 TLS란?": "2062f9286a725adafda3a5937f6be216909e4a0b5a9090912bffa383d4a0cd3f",
