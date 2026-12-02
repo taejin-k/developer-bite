@@ -52,3 +52,7 @@ npm run build           # 이력서 재생성 + 두 콘텐츠 검증 + dist 생�
 ## 기술 구성
 
 Vanilla JavaScript, HTML/CSS, PWA Service Worker, Node.js 빌드 도구, Vercel 배포 및 Redis 기반 동기화 API를 사용합니다. `dist/`와 `.vercel/`은 Git에서 제외됩니다.
+
+## GitHub Pages 추가 배포
+
+main에 푸시하면 `.github/workflows/pages.yml`이 검증·빌드 후 https://taejin-k.github.io/developer-bite/ 에 배포합니다. GitHub Pages 빌드는 하위 경로에 맞게 정적 파일 경로와 PWA 시작 경로를 변경합니다. 기존 Vercel 배포는 그대로 유지하며, GitHub Pages의 기기 간 동기화는 Vercel API를 호출합니다. Vercel 접속이 차단된 네트워크에서는 학습과 기기 내 저장은 가능하지만 동기화는 실패할 수 있습니다. 주소별 브라우저 저장소는 별개이므로 기존 기록을 가져오려면 같은 동기화 ID를 사용해야 합니다.

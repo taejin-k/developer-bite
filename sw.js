@@ -1,4 +1,4 @@
-const CACHE_NAME = "interview-bite-v78";
+const CACHE_NAME = "interview-bite-v79";
 const APP_SHELL = [
   "/",
   "/index.html",
@@ -32,7 +32,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
-  if (url.pathname.startsWith("/api/")) return;
+  if (url.pathname.includes("/api/")) return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {

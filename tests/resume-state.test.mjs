@@ -129,3 +129,17 @@ test('sync API round-trips both namespaces and keeps newer deletion records', as
   assert.equal(saved.records.completed['resume-groupware-federation'].value, false);
   assert.equal(saved.records.bookmarks['resume-profile-teaching'].value, true);
 });
+
+test('GitHub Pages sync preflight permits only the configured origin', async () => {
+  for (const [origin, status] of [
+    ['https://taejin-k.github.io', 204],
+    ['https://unrelated.example', 403],
+  ]) {
+    const headers = {};
+    const res = { setHeader(key, value) { headers[key] = value; }, end() {} };
+    await handler({ method: 'OPTIONS', headers: { origin } }, res);
+    assert.equal(res.statusCode, status);
+    assert.equal(headers['Access-Control-Allow-Origin'], status === 204 ? origin : undefined);
+    if (status === 204) assert.match(headers['Access-Control-Allow-Methods'], /PUT/);
+  }
+});

@@ -134,6 +134,22 @@ function sendJson(res, status, body) {
 }
 
 export default async function handler(req, res) {
+  // Only the additional GitHub Pages deployment may call this API cross-origin.
+  const origin = req.headers?.origin;
+  if (origin) {
+    res.setHeader("Vary", "Origin");
+    if (origin === "https://taejin-k.github.io") {
+      res.setHeader("Access-Control-Allow-Origin", origin);
+      res.setHeader("Access-Control-Allow-Methods", "GET, PUT, OPTIONS");
+      res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+    }
+  }
+  if (req.method === "OPTIONS") {
+    res.statusCode = origin === "https://taejin-k.github.io" ? 204 : 403;
+    res.end();
+    return;
+  }
+
   const syncId = normalizeSyncId(req.query?.id);
   if (!syncId) {
     sendJson(res, 400, { error: "동기화 ID가 필요합니다." });
