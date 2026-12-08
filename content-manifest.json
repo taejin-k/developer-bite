@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "approvedAt": "2026-12-07T16:16:23.717Z",
+  "approvedAt": "2026-12-08T12:25:22.707Z",
   "questions": {
     "호스트란?": "4fb0a4e8241324c00933655672146fcc9c5b8c80d702c9ef5baf3d3154551690",
     "도메인이란?": "40b3b73b56da657cd0f893ffb05f9ae224e4fe41e332860256700a7c2feeac60",
@@ -45,7 +45,7 @@
     "Nginx란?": "8a1ddcc7e9a32f318631d23370948adbb2aee87d3cfbe90f685d8c394155bddf",
     "프록시 서버와 리버스 프록시의 차이는?": "da5bbedffc42277927b3e1ddfe0885cd7d94389ce457dbeb7001cd85a9624add",
     "로드 밸런서란?": "e86b582de3091ec1d43553ba75e2c0889c323c35740bd0b2b2a5a4e78fc0a290",
-    "SSL과 TLS란?": "91186c42bf6368aaa1fb6bfc73415403767c835db7fc2cc8d61d9f3179c85014",
+    "SSL과 TLS란?": "7cfef39f6633884e1557eb18431ae3aa42f7d89689affab32c0f584b9f50a817",
     "TLS 인증서란?": "1d5345dd894bdb4d98f4d45e0e47d5abcb0421a0100be076f1db1935208bb066",
     "TLS handshake란?": "df34f127c2c898598730b3eec3ac8250c5c4410f4a96bcf7f1a5910a8a3d789e",
     "HTTP와 HTTPS란?": "4485e0f98d4a016390f1c1e9a1e11bf4a70225bab04dd80b65e598d2047d20b2",
