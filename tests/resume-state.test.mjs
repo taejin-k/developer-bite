@@ -47,7 +47,7 @@ test('inserted lessons keep existing learning progress IDs', async () => {
   const app = await client({ completed: ['q-29'], bookmarks: ['q-157'], updatedAt: 10 });
   const source = await readFile(new URL('../notion_technical_questions_final.txt', import.meta.url), 'utf8');
   const questions = app.run(`parseQuestions(${JSON.stringify(source)}).map(({id, title, answer}) => ({id, title, answer}))`);
-  assert.equal(questions.length, 179);
+  assert.equal(questions.length, 178);
   assert.equal(questions.find(({title}) => title === 'TLS handshake란?').id, 'q-179');
   assert.equal(questions.find(({title}) => title === 'TLS 인증서란?').id, 'q-178');
   assert.equal(questions.find(({title}) => title === 'DNS란?').id, 'q-21');
@@ -68,7 +68,7 @@ test('inserted lessons keep existing learning progress IDs', async () => {
   assert.equal(questions.find(({title}) => title === 'Binary 데이터란?').id, 'q-162');
   assert.equal(questions.find(({title}) => title === 'Bit란?').id, 'q-163');
   assert.equal(questions.find(({title}) => title === 'Byte란?').id, 'q-164');
-  assert.equal(questions.find(({title}) => title === 'QUIC란?').id, 'q-158');
+  assert.equal(questions.some(({title}) => title === 'QUIC란?'), false);
   assert.equal(questions.find(({title}) => title === 'Base64 / Base64URL이란?').id, 'q-159');
   assert.equal(questions.find(({title}) => title === 'Path란?').id, 'q-160');
   assert.equal(questions.find(({title}) => title === 'Access Token / Refresh Token이란?').id, 'q-161');
