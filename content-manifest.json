@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "approvedAt": "2026-12-08T13:11:29.454Z",
+  "approvedAt": "2026-12-08T13:12:23.764Z",
   "questions": {
     "호스트란?": "4fb0a4e8241324c00933655672146fcc9c5b8c80d702c9ef5baf3d3154551690",
     "도메인이란?": "40b3b73b56da657cd0f893ffb05f9ae224e4fe41e332860256700a7c2feeac60",
@@ -48,7 +48,7 @@
     "SSL과 TLS란?": "7cfef39f6633884e1557eb18431ae3aa42f7d89689affab32c0f584b9f50a817",
     "TLS 인증서란?": "1d5345dd894bdb4d98f4d45e0e47d5abcb0421a0100be076f1db1935208bb066",
     "TLS handshake란?": "7c6c61c63e9da2efaad153a46abb2d49808f43d5610b909ad18cd1e7cafe3164",
-    "TCP란?": "b6c730a0d5d3eb0fc8a2390bc33f43eefdb12ad3c59fd434f7c6b648a6a4175a",
+    "TCP란?": "9946a4221200bb780738680cd60a7bed5360b7a351a0a92939980937707b60c5",
     "TCP handshake란?": "f32c1f22e49465bc9811027918f95d4c75e2b31c5c06e10919479bce6b0406e3",
     "HTTP와 HTTPS란?": "4485e0f98d4a016390f1c1e9a1e11bf4a70225bab04dd80b65e598d2047d20b2",
     "대칭키와 비대칭키란?": "925430f4e724028c212dd5916b35152858294941f98971c4b2a82cc92c5a4a5a",
