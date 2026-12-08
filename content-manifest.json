@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "approvedAt": "2026-12-08T12:25:22.707Z",
+  "approvedAt": "2026-12-08T12:37:49.115Z",
   "questions": {
     "호스트란?": "4fb0a4e8241324c00933655672146fcc9c5b8c80d702c9ef5baf3d3154551690",
     "도메인이란?": "40b3b73b56da657cd0f893ffb05f9ae224e4fe41e332860256700a7c2feeac60",
@@ -47,7 +47,7 @@
     "로드 밸런서란?": "e86b582de3091ec1d43553ba75e2c0889c323c35740bd0b2b2a5a4e78fc0a290",
     "SSL과 TLS란?": "7cfef39f6633884e1557eb18431ae3aa42f7d89689affab32c0f584b9f50a817",
     "TLS 인증서란?": "1d5345dd894bdb4d98f4d45e0e47d5abcb0421a0100be076f1db1935208bb066",
-    "TLS handshake란?": "df34f127c2c898598730b3eec3ac8250c5c4410f4a96bcf7f1a5910a8a3d789e",
+    "TLS handshake란?": "7c6c61c63e9da2efaad153a46abb2d49808f43d5610b909ad18cd1e7cafe3164",
     "HTTP와 HTTPS란?": "4485e0f98d4a016390f1c1e9a1e11bf4a70225bab04dd80b65e598d2047d20b2",
     "쿠버네티스(K8s)란?": "515541737140b46251ed4bb55432ac0a216f58b5a7ecd84f166731266120ae72",
     "인그레스란?": "3af340e2a177775031ea09d17b9fd6cd194b2bc5aa9839b63ce221afee33ad36",
