@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "approvedAt": "2026-12-09T12:48:16.009Z",
+  "approvedAt": "2026-12-09T12:53:25.463Z",
   "questions": {
     "호스트란?": "4fb0a4e8241324c00933655672146fcc9c5b8c80d702c9ef5baf3d3154551690",
     "도메인이란?": "40b3b73b56da657cd0f893ffb05f9ae224e4fe41e332860256700a7c2feeac60",
@@ -52,8 +52,8 @@
     "TCP handshake란?": "db593edc5ac841642d74de5aeac7f7415c8e40577e4566593689e965a3cbc335",
     "HTTP Keep-Alive란?": "f35a2c17af0edffa16ffb792b8c384275c87dc69b3f87f7cb89fb8fe3e929ef0",
     "HTTP와 HTTPS란?": "4485e0f98d4a016390f1c1e9a1e11bf4a70225bab04dd80b65e598d2047d20b2",
-    "대칭키와 비대칭키란?": "dddb1956d47f562c874c640b81c94b4822d19789c36a400a20031d0d56459cda",
-    "하이브리드 암호화란?": "1fbdb7cc7538b2869efa093d3c2be32f2b339d3dc946fdd2dc234e0573360d5d",
+    "대칭키와 비대칭키란?": "dfdb9784ad70279c75f9e6c3f5dca8cf99ce23a6da281120989975285ccf8f6f",
+    "하이브리드 암호화란?": "293440d6a5e3d53aa77d8999d00ee2e504b6a5b6cf5c1e557df0e8f6ed325a2b",
     "쿠버네티스(K8s)란?": "515541737140b46251ed4bb55432ac0a216f58b5a7ecd84f166731266120ae72",
     "인그레스란?": "3af340e2a177775031ea09d17b9fd6cd194b2bc5aa9839b63ce221afee33ad36",
     "SSO란?": "290430d326201952649e131def13bc9c79bec75d611952c7612f4ee46f01a221",
