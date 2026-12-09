@@ -47,7 +47,7 @@ test('inserted lessons keep existing learning progress IDs', async () => {
   const app = await client({ completed: ['q-29'], bookmarks: ['q-157'], updatedAt: 10 });
   const source = await readFile(new URL('../notion_technical_questions_final.txt', import.meta.url), 'utf8');
   const questions = app.run(`parseQuestions(${JSON.stringify(source)}).map(({id, title, answer}) => ({id, title, answer}))`);
-  assert.equal(questions.length, 178);
+  assert.equal(questions.length, 177);
   assert.equal(questions.find(({title}) => title === 'TLS handshake란?').id, 'q-179');
   assert.equal(questions.find(({title}) => title === 'TLS 인증서란?').id, 'q-178');
   assert.equal(questions.find(({title}) => title === 'DNS란?').id, 'q-21');
@@ -76,7 +76,7 @@ test('inserted lessons keep existing learning progress IDs', async () => {
   assert.equal(questions.at(-1).id, 'q-157');
   assert.equal(app.run('state.completed.has("q-29")'), true);
   assert.equal(app.run('state.bookmarks.has("q-157")'), true);
-  assert.equal(questions.find(({title}) => title.startsWith('HTTP/1.0과')).answer.split('\n').length, 6);
+  assert.equal(questions.some(({title}) => title.startsWith('HTTP/1.0과')), false);
 });
 
 test('learning categories reflect topics rather than incidental examples', async () => {
